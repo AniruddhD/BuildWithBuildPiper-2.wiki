@@ -8,9 +8,9 @@ In this section of the lab, we'll onboard the teamname-database Service under yo
 
 Prerequisites
 
-Your-Team-Application
+  * Your-Team-Application
 
-Setup Environments
+  * Setup Environments
 
 Follow the steps below for onboarding the database.
 
