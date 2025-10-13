@@ -14,7 +14,7 @@
 
 * After login the Builpiper, Dashboard will look like this.
 
-
+<img width="1046" height="498" alt="image" src="https://github.com/user-attachments/assets/8886b0d5-638c-4c82-ac1c-4e29127f9de7" />
 
 Once all the above steps are completed then you are good to start with.
 
