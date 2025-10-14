@@ -16,25 +16,29 @@ Follow the steps below for onboarding the database.
 
 Step 1: Fork the [Repository](https://github.com/opstree/OT-Microservices) in your github account.
 
-<img width="1621" height="743" alt="image" src="https://github.com/user-attachments/assets/d01e08d1-e94f-4ad0-a9b6-494d230938cd" />
+
+<img width="900" height="400" alt="image" src="https://github.com/user-attachments/assets/c6670552-4794-46f0-9b7e-eae24557af02" />
+
 
 Step 2: Now integrate [Repository](https://github.com/opstree/OT-Microservices) with the buildpiper and click on Add Repo.
 
-<img width="1592" height="720" alt="image" src="https://github.com/user-attachments/assets/3a364917-c1f3-4990-9d88-d3c592c73246" />
+<img width="900" height="400" alt="image" src="https://github.com/user-attachments/assets/d6b4f16d-bced-4716-860a-4dfd54b9c2c3" />
+
 
 Step 3: Select the Github.
 
-<img width="1575" height="717" alt="image" src="https://github.com/user-attachments/assets/f40d6de3-2c08-4e7e-a413-44899210dd4e" />
+<img width="900" height="400" alt="image" src="https://github.com/user-attachments/assets/f40d6de3-2c08-4e7e-a413-44899210dd4e" />
 
 Step 4: Enter the following details and you can keep the blank Secrets as it is a public repo.
 
 * Follow this naming convention <yourteamname-microservicename>
 
-<img width="1920" height="867" alt="image" src="https://github.com/user-attachments/assets/17fcd491-2c93-4645-bdaa-17b280a064c5" />
+<img width="900" height="400" alt="image" src="https://github.com/user-attachments/assets/17fcd491-2c93-4645-bdaa-17b280a064c5" />
 
 Step 5: Click on Service Overview in your <teamname>-application and Click on Add Service.
 
-<img width="1569" height="746" alt="image" src="https://github.com/user-attachments/assets/51f2b212-2084-4355-9b3a-c99e3bee010a" />
+<img width="900" height="400" alt="image" src="https://github.com/user-attachments/assets/b0821e2c-44fd-410a-9761-f9e10c1fa676" />
+
 
 Step 6: Enter your service name and then click on Save & Continue.
 
