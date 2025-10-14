@@ -27,7 +27,7 @@ Step 2: Now integrate [Repository](https://github.com/opstree/OT-Microservices) 
 
 Step 3: Select the Github.
 
-<img width="900" height="400" alt="image" src="https://github.com/user-attachments/assets/f40d6de3-2c08-4e7e-a413-44899210dd4e" />
+<img width="900" height="400" alt="image" src="https://github.com/user-attachments/assets/482f7bfb-33e8-4dc5-9eff-56d9fc37149e" />
 
 Step 4: Enter the following details and you can keep the blank Secrets as it is a public repo.
 
