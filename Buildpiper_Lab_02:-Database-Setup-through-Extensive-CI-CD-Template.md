@@ -22,7 +22,7 @@ Follow the steps below for onboarding the application.
 
 * Go to your team-application and click on Edit.
 
-<img width="900" height="400" alt="image" src="https://github.com/user-attachments/assets/701f88c6-0d7c-49fc-a813-603723f63d24" />
+<img width="900" height="400" alt="image" src="https://github.com/user-attachments/assets/97b149fa-43de-497e-bc2d-ec9ce640d721" />
 
 * Select Extensive-CI template from the dropdown and Click on Save & Continue.
 
