@@ -95,7 +95,7 @@ Step 8: Click on Save and Continue.
 
 * As we can see that our Build Job completed successfully.
 
-<img width="1920" height="881" alt="image" src="https://github.com/user-attachments/assets/3911d588-767a-4189-bc8d-169650d9df27" />
+<img width="900" height="400" alt="image" src="https://github.com/user-attachments/assets/9ee8ed48-36bf-46da-9f78-0c8446a61068" />
 
 # Deployment
 
