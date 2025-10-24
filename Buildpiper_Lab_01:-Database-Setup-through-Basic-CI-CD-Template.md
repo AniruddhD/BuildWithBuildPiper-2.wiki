@@ -44,17 +44,16 @@ Step 6: Enter your service name and then click on Save & Continue.
 
 * Follow this naming convention <yourteamname-database>
 
-<img width="1920" height="881" alt="image" src="https://github.com/user-attachments/assets/ce1e970c-e148-4222-a117-1962700de498" />
+<img width="900" height="400" alt="image" src="https://github.com/user-attachments/assets/1a343c8e-ae8d-47af-9719-4684ad0bef38" />
+
 
 Step 7: Select the following details below.
 
 * Environment: dev
 
-* User Access Role Groups: DEV and DEVOPS
-
 * Select Job Template Version 2: Basic-CI
 
-<img width="1912" height="927" alt="image" src="https://github.com/user-attachments/assets/62f9a247-8f4a-40af-bbad-fdf8bd8fcab1" />
+<img width="900" height="400" alt="image" src="https://github.com/user-attachments/assets/a2b2f892-f452-4bec-a530-e097cb78497b" />
 
 Step 8: Click on Save and Continue.
 
@@ -62,7 +61,7 @@ Step 8: Click on Save and Continue.
 
 * Now, click on Configure Build.
 
-<img width="1908" height="901" alt="image" src="https://github.com/user-attachments/assets/9b7cce39-3017-4919-be0c-a2734b395277" />
+<img width="900" height="400" alt="image" src="https://github.com/user-attachments/assets/0064a7dc-90da-4833-80ff-e9ec679e582d" />
 
 * Select the OT-Microservice : https://github.com/opstree/OT-Microservices and click on Load Branches.
 
@@ -74,27 +73,25 @@ Step 8: Click on Save and Continue.
 
   * Enter Docker File Path: Dockerfile and then click on Continue.
 
-<img width="1899" height="915" alt="image" src="https://github.com/user-attachments/assets/36d38c36-9bed-4a19-b6b9-79983291be16" />
+<img width="900" height="400" alt="image" src="https://github.com/user-attachments/assets/9c4b8054-9766-4d52-bf49-8a4f023e209e" />
 
 * Select the Language: Other and then click on Continue.
 
-<img width="1909" height="893" alt="image" src="https://github.com/user-attachments/assets/96972d16-3ea7-4404-969d-30ff4cca5652" />
+<img width="900" height="400" alt="image" src="https://github.com/user-attachments/assets/ca03a5ec-673d-4ce4-95c4-6c2687ceeacc" />
 
 * Skip and click on Continue.
 
-<img width="1911" height="894" alt="image" src="https://github.com/user-attachments/assets/f78e8e6e-184a-4bb7-a8c6-a4b150210ef2" />
+<img width="900" height="400" alt="image" src="https://github.com/user-attachments/assets/23ab52d8-c144-46df-878d-dabd7f796ecf" />
 
-* Click on Submit.
-
-<img width="1906" height="905" alt="image" src="https://github.com/user-attachments/assets/6f7e48b4-4f9e-48fd-8bae-ad6d49817a53" />
 
 * Click on Build Button and then Trigger Build.
 
-<img width="1634" height="758" alt="image" src="https://github.com/user-attachments/assets/3c72e6fb-0041-4eb6-b7a8-5296a65ae8d0" />
+<img width="900" height="400" alt="image" src="https://github.com/user-attachments/assets/a6f72d3a-a4e0-4ca5-a1b9-bec8c0b398f0" />
+
 
 * Scroll down and click on Build#{BuildNumber}, if you want to see the status and logs of the Build Image.
 
-<img width="1527" height="714" alt="image" src="https://github.com/user-attachments/assets/fbdb44ac-4a76-48a1-88a3-94621be4a265" />
+<img width="900" height="400" alt="image" src="https://github.com/user-attachments/assets/d2f62032-e8f2-4316-9022-c8cc9d64df10" />
 
 * As we can see that our Build Job completed successfully.
 
