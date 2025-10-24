@@ -101,7 +101,7 @@ Step 8: Click on Save and Continue.
 
 * To Deploy the Image first we need to configure DEPLOY DETAILS. And We can perform this task using BuildPiper-UI. So return to your previous tab for BuildPiper-UI section.
 
-<img width="1520" height="735" alt="image" src="https://github.com/user-attachments/assets/5a645e61-a072-459b-a228-4360ddc04185" />
+<img width="900" height="400" alt="image" src="https://github.com/user-attachments/assets/64257cd4-9280-4790-8b31-d3316aa3893f" />
 
 * Fill in the Required Details for Deployment section and Access Level and click on Continue.
 
@@ -113,7 +113,7 @@ Step 8: Click on Save and Continue.
 
   * Desired Replica Count: 1 # This name will come automatically
 
-<img width="1903" height="875" alt="image" src="https://github.com/user-attachments/assets/1ad5c530-5691-43d3-86b5-ba52d75ef361" />
+<img width="900" height="400" alt="image" src="https://github.com/user-attachments/assets/90c2004e-d6ed-4f33-8866-f1df85ac16c9" />
 
 * Click on Access Level and select Ingress Type: Choosing it as Private as it is a Database
 
@@ -125,7 +125,7 @@ Step 8: Click on Save and Continue.
 
 * Click on Update and then Continue.
 
-<img width="1920" height="882" alt="image" src="https://github.com/user-attachments/assets/859a9d4d-0be3-4a5a-8689-49ae9f2e9613" />
+<img width="900" height="400" alt="image" src="https://github.com/user-attachments/assets/549906a7-da29-4e52-9402-ef459319cc59" />
 
 * Fill in the Required Details for Request Quota and click on Continue.
 
@@ -137,11 +137,11 @@ Step 8: Click on Save and Continue.
 
   * Limit CPU Quota: 1500
 
-<img width="1901" height="880" alt="image" src="https://github.com/user-attachments/assets/c750b753-c097-4fcc-ab90-1c4019f6e8f3" />
+<img width="900" height="400" alt="image" src="https://github.com/user-attachments/assets/37ccb9b3-796a-4f73-8fec-82ea910ec19c" />
 
 * Leave all the values as default and then click on Submit.
 
-<img width="1902" height="867" alt="image" src="https://github.com/user-attachments/assets/fec2f759-730f-4ba8-80c4-4d114f8a4a65" />
+<img width="900" height="400" alt="image" src="https://github.com/user-attachments/assets/d058b878-b77f-4172-92d2-c47642e79071" />
 
 * Let's deploy the image
 
@@ -149,21 +149,26 @@ Step 8: Click on Save and Continue.
 
   * tag: latest
 
-<img width="1585" height="745" alt="image" src="https://github.com/user-attachments/assets/c8fe07c2-72c5-483a-bfed-37a61e4551d5" />
+<img width="900" height="400" alt="image" src="https://github.com/user-attachments/assets/c377342f-9eb8-48c2-b736-472896c459ba" />
+
+
+<img width="900" height="400" alt="image" src="https://github.com/user-attachments/assets/c655bbcb-6e4d-42f9-80f0-28875afb7bcb" />
+
 
 * For checking the running status of your deploy details. Scroll down and click on Deploy#{Build Number}.
 
-<img width="1606" height="746" alt="image" src="https://github.com/user-attachments/assets/aa5d8513-6b3c-4be7-ad73-b99066c69c66" />
+<img width="900" height="400" alt="image" src="https://github.com/user-attachments/assets/7fada0af-2de2-4ca2-be86-bfba4a3f0a78" />
 
 * You can see the logs.
 
-<img width="1914" height="828" alt="image" src="https://github.com/user-attachments/assets/ddde0bc8-72c2-47f9-8163-67f5a6c5ed64" />
+<img width="900" height="400" alt="image" src="https://github.com/user-attachments/assets/36c375b3-fa24-4534-a5cb-e6badc5011d4" />
 
 * You can also visualize your pod deployment by clicking on Monitoring icon.
 
-<img width="1634" height="480" alt="image" src="https://github.com/user-attachments/assets/2d59460c-23e5-4f89-9a04-108cd481fe8f" />
+<img width="900" height="400" alt="image" src="https://github.com/user-attachments/assets/9aca1002-6afd-4276-baf9-921f55f74d59" />
 
-<img width="1910" height="863" alt="image" src="https://github.com/user-attachments/assets/12155d10-579f-46e3-bf28-b90f39146b2b" />
+
+<img width="900" height="400" alt="image" src="https://github.com/user-attachments/assets/2bf6b0b5-0978-4edd-8c5d-8a37ce3f1fd7" />
 
 ## Hurrayy!!! Microservice Build and Deployment has been done with the Basic CI/CD.....
 
